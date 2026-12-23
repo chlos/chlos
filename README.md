@@ -23,5 +23,5 @@ ads-serving infrastructure at **Yandex**.
 - **Observability:** OpenTelemetry, New Relic, Grafana, OpenTSDB
 - **Storage — hands-on:** MySQL, HBase, Docstore (Uber's in-house document DB)
 - **Storage — operational exposure** (on-call / ops): ClickHouse, Cassandra, Elasticsearch, M3/M3DB
-- **Languages:** Go, Java, Python, C++
+- **Languages:** Go, Python, C++, Java
 - **Infra:** Kubernetes, Terraform, AWS, Kafka, CI/CD (GitHub Actions, Atlantis)
