@@ -2,7 +2,7 @@
 
 **Senior Software Engineer — Infrastructure / Observability / Distributed Systems**
 
-Edinburgh, UK · [LinkedIn](https://www.linkedin.com/in/egor-fatyushin) · egor.fatyushin@gmail.com
+Edinburgh, UK · [LinkedIn](https://www.linkedin.com/in/egor-fatyushin)
 
 I build and run large-scale infrastructure:
 observability platforms at **Skyscanner** (OpenTelemetry adoption, OpenTSDB/HBase on AWS EMR),
